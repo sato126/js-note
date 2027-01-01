@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "notes": [
+    {
+      "id": "for-loop",
+      "title": "for文",
+      "category": "繰り返し処理",
+      "meaning": "条件が真である間、処理を繰り返す。",
+      "usage": "初期化・条件・更新を順に指定する。let index = 0 で開始、index < 5 で継続条件、index++ で繰り返すたびに1増やす。下の例は0〜4を表示する。",
+      "code": "for (let index = 0; index < 5; index++) {\n  console.log(index);\n}",
+      "status": "review",
+      "html": "",
+      "css": ""
+    },
+    {
+      "title": "document.querySelector()",
+      "category": "DOM操作",
+      "meaning": "HTMLの中から、指定したCSSセレクタに一致する最初の要素を取得する。",
+      "usage": "クラス名は .price、IDは #title のように指定する。",
+      "code": "const price = document.querySelector(\".price\");\nconsole.log(price);",
+      "status": "learning",
+      "html": "<p class=\"price\">1000円</p>\n<button class=\"btn\">価格を変更</button>",
+      "css": "body {\n  font-family: sans-serif;\n  padding: 24px;\n  color: #253c36;\n}\n.price { font-size: 32px; font-weight: bold; }\n.btn {\n  background: #38644e;\n  color: white;\n  padding: 10px 18px;\n  border: none;\n  border-radius: 8px;\n  cursor: pointer;\n}",
+      "id": "initial-0"
+    },
+    {
+      "title": "textContent",
+      "category": "DOM操作",
+      "meaning": "HTML要素の文字内容を取得したり、書き換えたりする。",
+      "usage": "HTMLに最初から書かれている文字を、JavaScriptで別の文字に変更できる。",
+      "code": "const price = document.querySelector(\".price\");\nprice.textContent = \"2000円\";",
+      "status": "learning",
+      "html": "<p class=\"price\">1000円</p>\n<button class=\"btn\">価格を変更</button>",
+      "css": "body {\n  font-family: sans-serif;\n  padding: 24px;\n  color: #253c36;\n}\n.price { font-size: 32px; font-weight: bold; }\n.btn {\n  background: #38644e;\n  color: white;\n  padding: 10px 18px;\n  border: none;\n  border-radius: 8px;\n  cursor: pointer;\n}",
+      "id": "initial-1"
+    },
+    {
+      "title": "addEventListener()",
+      "category": "イベント",
+      "meaning": "クリックなどのイベントが発生した時に、指定した処理を実行する。",
+      "usage": "第1引数にイベント名、第2引数に実行する関数を書く。",
+      "code": "const price = document.querySelector(\".price\");\nconst btn = document.querySelector(\".btn\");\n\nbtn.addEventListener(\"click\", function() {\n  price.textContent = \"2000円\";\n  console.log(\"価格を変更しました！\");\n});",
+      "status": "learning",
+      "html": "<p class=\"price\">1000円</p>\n<button class=\"btn\">価格を変更</button>",
+      "css": "body {\n  font-family: sans-serif;\n  padding: 24px;\n  color: #253c36;\n}\n.price { font-size: 32px; font-weight: bold; }\n.btn {\n  background: #38644e;\n  color: white;\n  padding: 10px 18px;\n  border: none;\n  border-radius: 8px;\n  cursor: pointer;\n}",
+      "id": "initial-2"
+    },
+    {
+      "title": "const / let",
+      "category": "変数",
+      "meaning": "値を変数に保存する。constは再代入できず、letは再代入できる。",
+      "usage": "基本はconstを使い、後から値を変更する必要がある場合にletを使う。",
+      "code": "const width = 1200;\nlet columns = 3;\ncolumns = 4;\nconsole.log(width / columns);",
+      "status": "review",
+      "id": "initial-3",
+      "html": "",
+      "css": ""
+    },
+    {
+      "title": "console.log()",
+      "category": "デバッグ",
+      "meaning": "変数の値や文字をコンソールに表示する。",
+      "usage": "F12の開発者ツールや実行ラボのコンソールで結果を確認できる。HTML上には表示されない。",
+      "code": "const name = \"JavaScript\";\nconsole.log(\"こんにちは、\" + name + \"！\");",
+      "status": "review",
+      "id": "initial-4",
+      "html": "",
+      "css": ""
+    },
+    {
+      "title": "四則演算",
+      "category": "計算",
+      "meaning": "JavaScriptで足し算・引き算・掛け算・割り算を行う。",
+      "usage": "+、-、*、/ を使う。レイアウト幅の計算にも役立つ。",
+      "code": "const width = 1200;\nlet columns = 3;\nlet columnWidth = width / columns;\n\nconsole.log(columnWidth);",
+      "status": "review",
+      "id": "initial-5",
+      "html": "",
+      "css": ""
+    }
+  ],
+  "memos": [
+    {
+      "id": "memo-data-types",
+      "title": "JavaScriptのデータ型",
+      "category": "基礎知識",
+      "body": "JavaScriptの値には「データ型」という種類がある。\n\nはじめに覚えたいデータ型\n・Number（数値）：100、3.14\n・String（文字列）：\"こんにちは\"、\"100\"\n・Boolean（真偽値）：true、false\n・undefined：値が設定されていない\n・null：意図的に値がないことを表す\n・Object（オブジェクト）：複数の値をまとめて扱える。配列もオブジェクトの一種。\n\nほかに BigInt と Symbol もある。\n\n例：数値の100と文字列の\"100\"は、同じ見た目でも別の型。typeof で値の型を確認できる（ただし typeof null は \"object\" になる）。",
+      "updated": ""
+    }
+  ]
+}
