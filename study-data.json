@@ -103,6 +103,20 @@
   ],
   "memos": [
     {
+      "id": "memo-comparison-logical",
+      "title": "比較演算子と論理演算子",
+      "category": "条件分岐",
+      "body": "【比較演算子（大小比較・等値比較）】\n2つの値を比較して、true（真）またはfalse（偽）を返す。\n\n>    より大きい（超える）\n<    より小さい（未満）\n>=   以上（大きい、または等しい）\n<=   以下（小さい、または等しい）\n===  厳密に等しい（型も値も同じ）\n!==  厳密に等しくない（型または値が異なる）\n\n例：\n80 >= 60 → true\n50 <= 60 → true\n60 === 60 → true\n60 !== 60 → false\n60 === \"60\" → false（数値と文字列は別の型）\n\n【論理演算子】\n!   論理否定（NOT）：条件の真偽を逆転させる。\n&&  論理積（AND）：両方の条件が真なら成立（かつ）。\n||  論理和（OR）：少なくとも一方の条件が真なら成立（または）。\n\n!true → false\n!false → true\ntrue && false → false\ntrue || false → true\n\n【if文での使用例】\nconst score = 80;\nconst submitted = true;\n\nif (score >= 60 && submitted) {\n  console.log(\"合格！\");\n}\n\n点数が60点以上、かつ提出済みの場合だけ合格。\n\nif (!submitted) {\n  console.log(\"未提出です\");\n}\n\n!submitted は、提出済みならfalse、未提出ならtrueとなる。\n\n注意：演算子は半角で入力する。!== のイコールは2個。! は真偽値以外に使った場合も真偽値に変換してから否定する。",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "memo-if-else-if",
+      "title": "if・else if・elseの使い方",
+      "category": "条件分岐",
+      "body": "else if を使うと、複数の条件を順番に判定できる。\n\n【基本形】\nif (条件1) {\n  // 条件1がtrueの場合\n} else if (条件2) {\n  // 条件1がfalseで、条件2がtrueの場合\n} else {\n  // どの条件もfalseの場合\n}\n\n【サンプル】\nconst score = 80;\n\nif (score >= 90) {\n  console.log(\"優秀\");\n} else if (score >= 60) {\n  console.log(\"合格\");\n} else {\n  console.log(\"不合格\");\n}\n\nこの例では「合格」と表示される。\n条件は上から順番に確認され、最初にtrueになった処理だけが実行される。else if は何個でも追加でき、else は必要なときだけ書く。",
+      "updated": "2027-01-01"
+    },
+    {
       "id": "memo-loop-basics",
       "title": "ループ文とfor文の仕組み",
       "category": "繰り返し処理",
