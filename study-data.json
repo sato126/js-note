@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "notes": [
     {
+      "id": "if-statement",
+      "title": "if文",
+      "category": "条件分岐",
+      "meaning": "条件式が真（true）のときだけ、指定した処理を実行する。条件によって実行する処理を変えたいときに使う。",
+      "usage": "if (条件式) { 処理 } の形で書く。条件式がtrueなら波括弧 {} の中を実行する。falseなら実行せず、if文の後に進む。else を続けると、条件に当てはまらなかった場合の処理も指定できる。>= は「以上」、=== は「厳密に等しい」を表す。代入の = と比較の === を混同しないように注意。",
+      "code": "const score = 80;\n\nif (score >= 60) {\n  console.log(\"合格！\");\n} else {\n  console.log(\"不合格\");\n}\n\n// scoreが60以上なら「合格！」\n// 60未満なら「不合格」",
+      "status": "review",
+      "html": "",
+      "css": ""
+    },
+    {
       "id": "array-basics",
       "title": "配列（Array）",
       "category": "配列",
