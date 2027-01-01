@@ -2,12 +2,23 @@
   "schemaVersion": 1,
   "notes": [
     {
+      "id": "array-basics",
+      "title": "配列（Array）",
+      "category": "配列",
+      "meaning": "複数の値を順番にまとめて管理する仕組み。配列に入っている1つ1つの値を「要素」と呼ぶ。",
+      "usage": "const または let のあとに配列を格納する変数名を書き、値を角括弧 [] で囲み、半角カンマ , で区切る。配列の添字（index）は0から始まる。例：array[0] は1。",
+      "code": "const array = [1, 2, 3];\n\nconsole.log(array);    // [1, 2, 3]\nconsole.log(array[0]); // 1\nconsole.log(array[1]); // 2\nconsole.log(array[2]); // 3",
+      "status": "review",
+      "html": "",
+      "css": ""
+    },
+    {
       "id": "for-loop",
       "title": "for文",
       "category": "繰り返し処理",
-      "meaning": "条件が真である間、処理を繰り返す。",
-      "usage": "初期化・条件・更新を順に指定する。let index = 0 で開始、index < 5 で継続条件、index++ で繰り返すたびに1増やす。下の例は0〜4を表示する。",
-      "code": "for (let index = 0; index < 5; index++) {\n  console.log(index);\n}",
+      "meaning": "同じ動作を繰り返し行うためのループ文。条件式が真（true）の間、波括弧内の処理を繰り返す。",
+      "usage": "for (初期化式; 条件式; 更新式) { 処理 } の形で書く。初期化式は最初の1回、条件式は各繰り返しの前、更新式は処理の後に実行される。例：let index = 0 は0から開始、index < 5 は5未満の間、index++ は1ずつ増やす。区切りのセミコロン ; は半角で書く。",
+      "code": "for (let index = 0; index < 5; index++) {\n  console.log(index);\n}\n// 出力：0, 1, 2, 3, 4（1行ずつ）",
       "status": "review",
       "html": "",
       "css": ""
@@ -80,6 +91,20 @@
     }
   ],
   "memos": [
+    {
+      "id": "memo-loop-basics",
+      "title": "ループ文とfor文の仕組み",
+      "category": "繰り返し処理",
+      "body": "ループ文とは、同じ動作を繰り返し行うためのもの。\n\n【for文の基本形】\nfor (初期化式; 条件式; 更新式) {\n  // 繰り返したい処理\n}\n\n① for の後の丸括弧 () に、初期化式・条件式・更新式を書く。区切りは半角のセミコロン ;。\n② 丸括弧の後に波括弧 {} を書き、その中に繰り返したい処理を書く。\n\n【具体例】\nfor (let index = 0; index < 3; index++) {\n  console.log(index);\n}\n\nlet index = 0：最初は0（初期化）\nindex < 3：3未満なら繰り返す（条件式）\nindex++：処理の後に1を足す（更新式・増減式）\n\n実行の流れ：初期化 → 条件を確認 → 処理 → 更新 → 条件を確認…\n条件がfalseになると終了する。\nこの例の結果は0、1、2。3は条件を満たさないため表示されない。",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "memo-array-basics",
+      "title": "配列とは？",
+      "category": "基礎知識",
+      "body": "配列は、複数の値を順番に並べてまとめて管理する仕組み。\n\n【配列の定義】\nconst array = [1, 2, 3];\n\n① const または let で変数を宣言する。\n② array は配列を格納する変数名（好きな名前でOK）。\n③ = の右側に角括弧 [] を書き、その中に値を半角カンマ , で区切って並べる。\n\n【補足】\n配列の値は「要素」、要素の位置を表す番号は「インデックス（添字）」という。\nインデックスは0から始まる。\narray[0] → 1\narray[1] → 2\narray[2] → 3\n\nconst で宣言した配列でも要素の変更はできるが、変数そのものに別の配列を再代入することはできない。",
+      "updated": "2027-01-01"
+    },
     {
       "id": "memo-data-types",
       "title": "JavaScriptのデータ型",
