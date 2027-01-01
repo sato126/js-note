@@ -95,7 +95,7 @@
       "id": "memo-loop-basics",
       "title": "ループ文とfor文の仕組み",
       "category": "繰り返し処理",
-      "body": "ループ文とは、同じ動作を繰り返し行うためのもの。\n\n【for文の基本形】\nfor (初期化式; 条件式; 更新式) {\n  // 繰り返したい処理\n}\n\n① for の後の丸括弧 () に、初期化式・条件式・更新式を書く。区切りは半角のセミコロン ;。\n② 丸括弧の後に波括弧 {} を書き、その中に繰り返したい処理を書く。\n\n【具体例】\nfor (let index = 0; index < 3; index++) {\n  console.log(index);\n}\n\nlet index = 0：最初は0（初期化）\nindex < 3：3未満なら繰り返す（条件式）\nindex++：処理の後に1を足す（更新式・増減式）\n\n実行の流れ：初期化 → 条件を確認 → 処理 → 更新 → 条件を確認…\n条件がfalseになると終了する。\nこの例の結果は0、1、2。3は条件を満たさないため表示されない。",
+      "body": "ループ文とは、同じ動作を繰り返し行うためのもの。\n\n【for文の基本形】\nfor (初期化式; 条件式; 更新式) {\n  // 繰り返したい処理\n}\n\n① for の後の丸括弧 () に、初期化式・条件式・更新式を書く。区切りは半角のセミコロン ;。\n② 丸括弧の後に波括弧 {} を書き、その中に繰り返したい処理を書く。\n\n【具体例】\nfor (let index = 0; index < 3; index++) {\n  console.log(index);\n}\n\nlet index = 0：最初は0（初期化）\nindex < 3：3未満なら繰り返す（条件式）\nindex++：処理の後に1を足す（更新式・増減式）\n\n実行の流れ：初期化 → 条件を確認 → 処理 → 更新 → 条件を確認…\n条件がfalseになると終了する。\nこの例の結果は0、1、2。3は条件を満たさないため表示されない。\n\n【配列のlengthを使ったfor文】\nlengthは、配列の長さを取得するプロパティ（普通の密な配列では要素の数）。メソッドではないため、length() ではなく .length と書く。\n\nconst array = [10, 20, 30];\n\nfor (let index = 0; index < array.length; index++) {\n  console.log(array[index]);\n}\n\nこの配列の場合、array.length は3。\nindex < array.length は「index が配列の長さより小さい間、繰り返す」という意味。\n\nindex = 0 → array[0] → 10\nindex = 1 → array[1] → 20\nindex = 2 → array[2] → 30\nindex = 3 → 条件式がfalseになり終了\n\n配列の長さは3だが、インデックスは0・1・2なので、最後は2になる。条件に <= を使うと最後に存在しない要素まで参照してしまうので注意。\n\nconsole.log(index) はインデックスを表示し、console.log(array[index]) はその位置の要素を表示する。\n\narray.length を使うと、配列の要素数が変わっても、条件式の数字を変更せずに全要素を順番に処理できる。条件式の後の ; はfor文の区切りで、lengthの一部ではない。",
       "updated": "2027-01-01"
     },
     {
